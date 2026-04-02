@@ -1,0 +1,165 @@
+/* ── Projects Page ── */
+.projects-page {
+  min-height: 100vh;
+  padding: 60px 48px;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+/* ── Header ── */
+.projects-header { text-align: center; }
+
+.projects-title {
+  font-size: 2.4rem;
+  font-weight: 800;
+  color: #c4f135;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  position: relative;
+  display: inline-block;
+}
+
+.projects-title::after {
+  content: '';
+  display: block;
+  width: 70px;
+  height: 4px;
+  background: #c4f135;
+  border-radius: 2px;
+  margin: 10px auto 0;
+}
+
+.projects-sub {
+  color: #64748b;
+  font-size: 15px;
+  margin-top: 10px;
+}
+
+/* ── Projects Grid ── */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+/* ── Project Card ── */
+.project-card {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
+  border-color: #475569;
+}
+
+/* ── Card Top ── */
+.card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px 0;
+  border-bottom: 2px solid;
+  padding-bottom: 16px;
+  margin-bottom: 4px;
+}
+
+.project-icon { font-size: 36px; }
+
+.project-num {
+  font-size: 28px;
+  font-weight: 800;
+  opacity: 0.4;
+}
+
+/* ── Card Body ── */
+.card-body {
+  padding: 16px 24px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.project-title {
+  font-size: 17px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.project-desc {
+  font-size: 13px;
+  color: #94a3b8;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* ── Tags ── */
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.p-tag {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid;
+  background: rgba(255,255,255,0.04);
+  letter-spacing: 0.3px;
+}
+
+/* ── Card Footer ── */
+.card-footer {
+  display: flex;
+  gap: 10px;
+  padding: 16px 24px 20px;
+  border-top: 1px solid #334155;
+  margin-top: auto;
+}
+
+.btn-live,
+.btn-code {
+  flex: 1;
+  text-align: center;
+  text-decoration: none;
+  padding: 9px 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.btn-live {
+  background: #c4f135;
+  color: #0f172a;
+}
+.btn-live:hover  { background: #d4ff45; }
+.btn-live:active { transform: scale(0.97); }
+
+.btn-code {
+  background: #0f172a;
+  color: #94a3b8;
+  border: 1px solid #334155;
+}
+.btn-code:hover  { background: #334155; color: #fff; }
+.btn-code:active { transform: scale(0.97); }
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .projects-page  { padding: 40px 20px; gap: 32px; }
+  .projects-title { font-size: 1.8rem; }
+  .projects-grid  { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,149 @@
+/* ── Skills Page ── */
+.skills-page {
+  min-height: 100vh;
+  padding: 60px 48px;
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+/* ── Header ── */
+.skills-header {
+  text-align: center;
+}
+
+.stack {
+  font-size: 2.4rem;
+  font-weight: 800;
+  color: #c4f135;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  position: relative;
+  display: inline-block;
+}
+
+.stack::after {
+  content: '';
+  display: block;
+  width: 70px;
+  height: 4px;
+  background: #c4f135;
+  border-radius: 2px;
+  margin: 10px auto 0;
+}
+
+.skills-sub {
+  color: #64748b;
+  font-size: 15px;
+  margin-top: 8px;
+}
+
+/* ── Skills Grid ── */
+.skills-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ── Skill Card ── */
+.skill-card {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 16px;
+  padding: 20px 24px;
+  transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+
+.skill-card:hover {
+  transform: translateX(6px);
+  border-color: #c4f135;
+  box-shadow: 0 4px 20px rgba(196, 241, 53, 0.1);
+}
+
+/* ── Skill Top Row ── */
+.skill-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.skill-icon    { font-size: 24px; }
+
+.skill-name {
+  flex: 1;
+  font-size: 15px;
+  font-weight: 600;
+  color: #e2e8f0;
+}
+
+.skill-percent {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* ── Progress Bar ── */
+.skill-bar-bg {
+  width: 100%;
+  height: 8px;
+  background: #0f172a;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.skill-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 1s ease;
+  box-shadow: 0 0 8px rgba(255,255,255,0.2);
+}
+
+/* ── Tags Section ── */
+.skills-tags {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 16px;
+  padding: 24px 28px;
+}
+
+.skills-tags h3 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+}
+
+.tags-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tag {
+  background: #0f172a;
+  color: #c4f135;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 16px;
+  border-radius: 999px;
+  border: 1px solid #c4f135;
+  transition: background 0.2s, color 0.2s;
+  cursor: default;
+}
+
+.tag:hover {
+  background: #c4f135;
+  color: #0f172a;
+}
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  .skills-page { padding: 40px 20px; }
+  .stack       { font-size: 1.6rem; }
+  .skill-card  { padding: 16px 18px; }
+}
